@@ -57,3 +57,6 @@
 ---
 
 ⭐ From [harshilgithubriit](https://github.com/harshilgithubriit)
+## 🐍 Contribution Snake
+
+![snake gif](https://github.com/harshilgithubriit/harshilgithubriit/blob/output/github-contribution-grid-snake.svg)
