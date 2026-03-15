@@ -1,6 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=200&section=header&text=Harshil%20Mishra&fontSize=40&fontColor=ffffff"/>
 
 <h1 align="center">Hi 👋, I'm Harshil Mishra</h1>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=harshilgithubriit&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+</p>
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=harshilgithubriit&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 <h3 align="center">AI Enthusiast | Data Analytics Learner | Web Developer</h3>
 
 <p align="center">
