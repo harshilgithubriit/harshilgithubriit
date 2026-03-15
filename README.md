@@ -1,0 +1,53 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=200&section=header&text=Harshil%20Mishra&fontSize=40&fontColor=ffffff"/>
+
+<h1 align="center">Hi 👋, I'm Harshil Mishra</h1>
+<h3 align="center">AI Enthusiast | Data Analytics Learner | Web Developer</h3>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Engineer+in+Progress;Data+Analytics+Learner;Full+Stack+Developer;Always+Learning+New+Things&center=true&width=500&height=45">
+</p>
+
+---
+
+## 🚀 About Me
+
+🎓 B.Tech Student  
+💻 Interested in **AI, Data Analytics and Backend Development**  
+🌱 Currently learning **Machine Learning and Python**  
+🚀 Building projects to improve my coding skills  
+
+---
+
+## 🛠 Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,php,mysql,git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![Harshil's GitHub stats](https://github-readme-stats.vercel.app/api?username=harshilgithubriit&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harshilgithubriit&theme=tokyonight)
+
+---
+
+## 📈 Top Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harshilgithubriit&layout=compact&theme=tokyonight)
+
+---
+
+## 🌐 Connect With Me
+
+📧 Email: harshmishra45072@gmail.com
+
+---
+
+⭐ From [harshilgithubriit](https://github.com/harshilgithubriit)
