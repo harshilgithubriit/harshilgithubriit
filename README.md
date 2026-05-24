@@ -2,15 +2,20 @@
 
 <h1 align="center">Hi 👋, I'm Harshil Mishra</h1>
 <p align="center">
+  <a href="https://harshilgithubriit.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐%20Interactive%20Portfolio-harshilgithubriit.github.io-9333ea?style=for-the-badge&logoColor=white" alt="Interactive Portfolio Badge"/>
+  </a>
+</p>
+<p align="center">
 <img src="https://komarev.com/ghpvc/?username=harshilgithubriit&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
 </p>
 ## 🏆 GitHub Trophies
 
 ![](https://github-profile-trophy.vercel.app/?username=harshilgithubriit&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-<h3 align="center">AI Enthusiast | Data Analytics Learner | Web Developer</h3>
+<h3 align="center">Gen AI Engineer | Data Analytics Specialist | Full-Stack Developer</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Engineer+in+Progress;Data+Analytics+Learner;Full+Stack+Developer;Always+Learning+New+Things&center=true&width=500&height=45">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Gen+AI+Engineer;Data+Analytics+Specialist;Full+Stack+Developer;Always+Learning+New+Things&center=true&width=500&height=45">
 </p>
 
 ---
